@@ -3,7 +3,9 @@
 ####Palermo, 4/5/6 Settembre 2015####
 
 Bozza di programma per l'evento organizzato da OpenData Sicilia 4/5/6 Settembre a Palermo, presso **Consorzio Arca** (che ringraziamo per l'ospitalità)
+
 Maggiori informazioni su [OpendataSicilia.it](http://opendatasicilia.it/ods15)
+
 ---
 
 ###Venerdì 04/09/2015###
